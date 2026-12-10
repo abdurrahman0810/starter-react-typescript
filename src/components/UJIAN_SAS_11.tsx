@@ -51,10 +51,10 @@ export default function UJIAN_SAS_11() {
   const onSubmit = (data: FormData) => setHasil(data);
 
   return (
-    <main className="flex min-h-screen justify-center bg-gray-100 p-4 text-gray-900">
+    <main className="flex min-h-screen justify-center bg-green-400 p-4 text-gray-900">
       <div className="flex w-full max-w-xl flex-col gap-6 bg-white p-6">
         <h1 className="text-2xl font-bold text-gray-900">
-          Pendaftaran uji Sertifikat IT Santri{" "}
+          Pendaftaran uji Sertifikat IT Santri
         </h1>
 
         <form onSubmit={handleSubmit(onSubmit)} className="flex flex-col gap-4">
@@ -62,7 +62,7 @@ export default function UJIAN_SAS_11() {
             <label className="text-sm text-gray-800">Nama Lengkap</label>
             <input
               {...register("nama")}
-              className="bg-gray-100 p-2 text-gray-900"
+              className="bg-green-400 p-2 text-gray-900"
             />
             {errors.nama && (
               <p className="text-sm text-red-600">{errors.nama.message}</p>
@@ -74,7 +74,7 @@ export default function UJIAN_SAS_11() {
             <input
               type="number"
               {...register("nis")}
-              className="bg-gray-100 p-2 text-gray-900"
+              className="bg-green-400 p-2 text-gray-900"
             />
             {errors.nis && (
               <p className="text-sm text-red-600">{errors.nis.message}</p>
@@ -86,7 +86,7 @@ export default function UJIAN_SAS_11() {
             <input
               type="number"
               {...register("umur")}
-              className="bg-gray-100 p-2 text-gray-900"
+              className="bg-green-400 p-2 text-gray-900"
             />
             {errors.umur && (
               <p className="text-sm text-red-600">{errors.umur.message}</p>
@@ -99,7 +99,7 @@ export default function UJIAN_SAS_11() {
               {["Laki-laki", "Perempuan"].map((item) => (
                 <label
                   key={item}
-                  className="flex items-center gap-2 bg-gray-100 p-2 text-gray-800"
+                  className="flex items-center gap-2 bg-green-400 p-2 text-gray-800"
                 >
                   <input
                     type="radio"
@@ -121,7 +121,7 @@ export default function UJIAN_SAS_11() {
             <label className="text-sm text-gray-800">Bidang Sertifikasi</label>
             <select
               {...register("bidang")}
-              className="bg-gray-100 p-2 text-gray-900"
+              className="bg-green-400 p-2 text-gray-900"
             >
               <option value="">Pilih bidang</option>
               {bidang.map((item) => (
@@ -141,7 +141,7 @@ export default function UJIAN_SAS_11() {
               {tools.map((item) => (
                 <label
                   key={item}
-                  className="flex items-center gap-2 bg-gray-100 p-2 text-gray-800"
+                  className="flex items-center gap-2 bg-green-400 p-2 text-gray-800"
                 >
                   <input type="checkbox" value={item} {...register("tools")} />
                   {item}
@@ -177,7 +177,7 @@ export default function UJIAN_SAS_11() {
         </form>
 
         {hasil && (
-          <div className="flex flex-col gap-2 bg-gray-100 p-4 text-gray-900">
+          <div className="flex flex-col gap-2 bg-green-400 p-4 text-gray-900">
             <h2 className="text-lg font-bold text-gray-900">
               Ringkasan Pendaftaran
             </h2>
